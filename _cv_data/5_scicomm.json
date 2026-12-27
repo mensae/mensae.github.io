@@ -6,7 +6,7 @@
             "url": " https://www.youtube.com/@enkk/videos",
             "subtitle":"Main Youtube Channel",            
             "description": "My YouTube channel offers clear, practical explanations of AI and LLMs, making complex concepts accessible to everyday people through straightforward, hype-free content.",
-            "views": "4.000.000+ total views"
+            "views": "5.000.000+ total views"
         }, 
         {
             "title": "AI Fundamentals",
@@ -35,6 +35,22 @@
             "subtitle": "How to write documents like a pro-player",
             "description": "In this live lecture I provide an introduction to LaTeX: how to write properly formatted documents.",
             "views": "180K+ views"
+        }
+    ],
+    "Tools": [
+        {
+            "title": "Osservatorio AI",
+            "url": "https://enkk.me/aio/",
+            "subtitle": "Curated AI news aggregator",
+            "description": "A free, ad-free website that gathers AI news from about twenty sources. An LLM filters the news first, then I select the items by hand, flagging the most relevant ones and grouping related stories together. Users can browse the news by type, category and source.",
+            "views": "60.000+ visits"
+        },
+        {
+            "title": "Tools per la Didattica",
+            "url": "https://www.di.unito.it/~mensa/didattica-tools",
+            "subtitle": "Interactive tools for teaching Computer Science",
+            "description": "A collection of interactive visualizations I developed to support teaching Computer Science fundamentals. Topics: representation of information, computer architectures, processes and virtual memory, networks and security. The collection also includes a 3D embedding visualizer for NLP.",
+            "views": ""
         }
     ],
     "Articles": [
