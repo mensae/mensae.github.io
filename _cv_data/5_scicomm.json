@@ -41,6 +41,7 @@
         {
             "title": "Osservatorio AI",
             "url": "https://enkk.me/aio/",
+            "icon": "https://enkk.me/aio/icon.svg",
             "subtitle": "Curated AI news aggregator",
             "description": "A free, ad-free website that gathers AI news from about twenty sources. An LLM filters the news first, then I select the items by hand, flagging the most relevant ones and grouping related stories together. Users can browse the news by type, category and source.",
             "views": "60.000+ visits"

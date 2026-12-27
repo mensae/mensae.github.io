@@ -81,6 +81,7 @@ function fillAnyCategory(container, cat_data) {
 						content += buildEducationElem(elem);
 						break;
 					case "youtube":
+					case "tools":
 					case "articles":
 						content += buildScicommElem(elem, subcat_name);
 						break;						
@@ -154,9 +155,12 @@ function buildScicommElem(elem, platform) {
 	switch (platform.toLowerCase()) {
 		case "youtube": icon = '<i class="fab fa-youtube" style="color:red" ></i>&nbsp;'; break;
 		case "twitch": icon = '<i class="fab fa-twitch"></i>&nbsp;'; break;
+		case "tools": icon = '<i class="fas fa-tools" style="color:#777"></i>&nbsp;'; break;
 		case "articles": icon = '<i class="far fa-file-alt" style="color:#777"></i>&nbsp;'; break;
 		default: icon = '<i class="fas fa-video"></i>&nbsp;'; break;
 	}
+	if (elem.icon) // an entry can have its own icon (image URL)
+		icon = '<img src="' + elem.icon + '" alt="" style="width:1.1em; height:1.1em; vertical-align:-0.15em">&nbsp;';
 
 	content += '<div class="section">'
 	content += '<div class="title-container">';
