@@ -31,13 +31,19 @@
             "url": "https://www.di.unito.it/~mensa/docs/Mensa_Doctor_Thesis.pdf"
         }
     ],
-    "Research Fellowship & Scholarships": [
+    "Academic Positions & Fellowships": [
         {
-            "title": "Fixed Term Research Fellow - Ricercatore a Tempo Determinato (RTDa)",
+            "title": "Assistant Professor (Tenure Track) – Ricercatore in Tenure Track (RTT)",
             "subtitle": "University of Turin - Department of Computer Science",
-            "description": "RTDa funded on the PNNR project 'CHANGES' (Cultural Heritage Active Innovation For Next-Gen Sustainable Society)",
-            "date": "since May 2023"
+            "description": "Selected for a six-year tenure-track position in Computer Science (INFO-01/A, concorso n. 9/RTT_DM193_PNRR). Expected start date: March 2028.",
+            "date": "selected December 2026"
         },        
+        {
+            "title": "Fixed-Term Research Fellow - Ricercatore a Tempo Determinato (RTDa)",
+            "subtitle": "University of Turin - Department of Computer Science",
+            "description": "Initially funded by the PNRR project 'CHANGES' (Cultural Heritage Active Innovation for Next-Gen Sustainable Society). The original three-year contract was extended by two years in May 2026.",
+            "date": "since May 2023"
+        },     
         {
             "title": "Research Fellowship - Assegno di Ricerca",
             "subtitle": "University of Turin - Department of Computer Science",
